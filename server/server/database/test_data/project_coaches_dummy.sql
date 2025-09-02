@@ -8,7 +8,8 @@ VALUES
     ('5_profitpulse', 'lam4821'),
     ('8_dataforge', 'rth4567'),
     ('9_ecoedge', 'joh1234'),
-    ('10_trendtide', 'rth4567')
+    ('10_trendtide', 'rth4567'),
+    ('10_hotdog', 'hd1826')
     -- ('6_nextwave', 'joh1234')
     -- ('11_vitavibe', 'jod1234'),
     -- ('12_flexflow', 'del1234'),
